@@ -1,0 +1,3 @@
+Welcome to the CopierExpress wiki, we’ll try to outline the process for leasing or renting a copier on [copierexpress.com](https://www.copierexpress.com). First you head over to copier express choose a copier you would like to rent then click on “select & customize” you will be shown the available options for your copier once you selected an option you can then choose a service contract for your copier there will be several options for each plan next you will be able to customize your delivery date and time as well as provide special instructions, next you will be shown a summary and presented with several payment options. Once done you will receive a confirmation email from our team confirming everything.
+
+
